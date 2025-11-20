@@ -13,16 +13,8 @@ class PostController extends Controller
      */
     public function index()
     {
-        $posts = Post::with('user')->latest()->get();
-    
-    // Si tu veux utiliser le layout Breeze pour le dashboard
-    if (request()->routeIs('dashboard')) {
-        return view('dashboard', compact('posts'));
-    }
-    
-    // Sinon utiliser le layout blog pour les autres pages
+$posts = Post::with('user')->latest()->get();
     return view('post.index', compact('posts'));
-        //
     }
 
     /**

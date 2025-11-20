@@ -46,7 +46,6 @@
                             </div>
                             <span class="text-sm text-gray-700">{{ $post->user->name }}</span>
                         </div>
-                        <a href="{{ route('posts.show', $post) }}" class="text-[#028090] hover:text-[#2D3142] text-sm font-medium">
                             Lire <i class="fas fa-arrow-right ml-1 text-xs"></i>
                         </a>
                     </div>

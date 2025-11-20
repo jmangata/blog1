@@ -9,8 +9,8 @@
             </div>
            
             <nav class="flex flex-wrap justify-center gap-4 md:gap-8">
-                <!-- Accueil → Dashboard -->
-                <a href="{{ route('dashboard') }}" class="font-medium hover:text-[#B8F3FF] transition-colors flex items-center">
+                <!-- Accueil → Page des posts -->
+                <a href="{{ route('posts.index') }}" class="font-medium hover:text-[#B8F3FF] transition-colors flex items-center">
                     <i class="fas fa-home mr-2"></i> Accueil
                 </a>
                 
